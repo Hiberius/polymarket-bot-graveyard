@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD041 -->
+
 <p><picture><source media="(max-width: 767px)" srcset=".github/cover-phone.webp"><img src=".github/cover.webp" width="100%" alt="Six trading bots. No survivors. Six small tombstones, v0 to v5, each with the face of a trading bot, under a line that goes down."></picture></p>
 
 # Polymarket bot graveyard: six trading bots that never made money
@@ -13,7 +15,7 @@ Between March and June 2026 I built six trading bots for Polymarket, one after a
 - **6 bots in 3 months** (29 Mar → 28 Jun 2026). No edge found, and not one profitable live trade.
 - **Real money lost: less than $60**, all in the first two weeks (v0 + v1), after which the Polymarket wallet was **banned** for order-spam. Everything after that was paper / shadow only.
 - Every version dies on the **same wall**: an assumed edge that, measured honestly, **does not exist** for a retail trader with a few hundred dollars.
-- The only thing that ever worked was the **shadow-first discipline of the last version**, it *correctly refused* to promote a coin-flip strategy to live trading. The system's job was to say "there's no edge here," and it did. 
+- The only thing that ever worked was the **shadow-first discipline of the last version**, it *correctly refused* to promote a coin-flip strategy to live trading. The system's job was to say "there's no edge here," and it did.
 
 ## The journey at a glance
 
