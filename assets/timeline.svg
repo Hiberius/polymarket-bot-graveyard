@@ -92,7 +92,7 @@
     <text x="14" y="48" font-size="30" font-weight="800" fill="#f5a623">v4</text>
     <text x="14" y="72" font-size="13" font-weight="700" fill="#e8e8ea">Maker-Only BTC</text>
     <line x1="14" y1="84" x2="151" y2="84" stroke="#2a2a30"/>
-    <text x="14" y="108" font-size="11" fill="#9a9aa2">4 May &#8211; 1 Jun</text>
+    <text x="14" y="108" font-size="11" fill="#9a9aa2">4 May &#8211; 28 Jun</text>
     <text x="14" y="126" font-size="11" fill="#9a9aa2">paper &#183; 55 days</text>
     <text x="14" y="160" font-size="11.5" fill="#c9c9d0">Chainlink fair-price</text>
     <text x="14" y="176" font-size="11.5" fill="#c9c9d0">maker + rebate</text>

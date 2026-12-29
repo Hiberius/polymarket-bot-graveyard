@@ -1,6 +1,6 @@
 # 04 — Maker-Only BTC (v4)
 
-**Dates:** 4 May – 1 June 2026 · **Mode:** paper (55 days) · **Outcome:** the maker *lost* money · **Code:** in [`bots/03-05-spectrix/`](../bots/03-05-spectrix/)
+**Dates:** 4 May – 28 June 2026 · **Mode:** paper (55 days) · **Outcome:** the maker *lost* money · **Code:** in [`bots/03-05-spectrix/`](../bots/03-05-spectrix/)
 
 Three versions had failed at *predicting*. So v4 tried to stop predicting. This is the longest-running bot in the graveyard — 55 continuous days — and the one that most thoroughly disproved its own thesis.
 

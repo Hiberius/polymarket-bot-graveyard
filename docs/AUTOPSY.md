@@ -71,7 +71,7 @@ Dates from the git log and real database timestamps. Outcomes from the DB, not t
 - **Real outcome from the DB:** 65 `long_tail_sniper` trades (04-28 → 04-30), **P&L ~0.** Broken funnel: 13,860 signals → 75 pass tier-0 → 12 orders → **0 filled.**
 - **Why dead:** elegant design, broken funnel implementation + AI latency (2–11s) > opportunity window (<1s). Four parallel proofs-of-concept converge on: *"the 5-min binary is a random walk."*
 
-### v4 — "Maker-Only BTC" (4 May → 1 Jun 2026) — **55 days paper, 0 live**
+### v4 — "Maker-Only BTC" (4 May → 28 Jun 2026) — **55 days paper, 0 live**
 
 - **What:** market maker on BTC 5m/15m/1h with `signal_engine_maker` (fair-price from a Chainlink LUT, 2.55M samples) + 3-AI Strategic Selector + 5 anti-toxic circuit breakers.
 - **Assumed edge:** Chainlink fair-price + **maker rebate 20–25%** (after the 30-Mar fee change). BTC 15m/1h less efficient than 5m.

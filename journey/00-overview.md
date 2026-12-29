@@ -21,7 +21,7 @@ The arc has a shape:
 | v1 | Shadow Sniper | 30 Mar – 5 Apr 2026 | live | yes — ~-$40, wallet **banned** |
 | v2 | Phantom | 11 Apr – 4 May 2026 | paper | no |
 | v3 | Long-Tail Sniper | 26 Apr – 4 May 2026 | never deployed live | no |
-| v4 | Maker-Only BTC | 4 May – 1 Jun 2026 | paper (55 days) | no |
+| v4 | Maker-Only BTC | 4 May – 28 Jun 2026 | paper (55 days) | no |
 | v5 | Oracle Gap | 1 Jun – 28 Jun 2026 | shadow-only | no |
 
 > There's also a **prologue**: before the SPECTRIX line, the same codebase existed as a Rust + Python + Docker "trading-engine" — an over-engineered start that folded directly into v0/v1. Its own 5-April post-mortem is quoted in [chapter 01](01-apex-and-shadow.md).
